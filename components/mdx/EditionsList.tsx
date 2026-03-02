@@ -49,12 +49,6 @@ export async function EditionsList() {
                   {edition.dates}
                 </div>
               )}
-              
-              {edition.theme && (
-                <Badge variant="outline" className="text-xs">
-                  {edition.theme}
-                </Badge>
-              )}
             </CardContent>
           </Card>
         </Link>
