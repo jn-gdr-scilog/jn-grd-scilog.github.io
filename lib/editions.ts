@@ -52,7 +52,7 @@ export async function getEditionsFromGitHub(): Promise<Edition[]> {
           year: repo.name,
           location: parts[0] || "À venir",
           dates: parts[1],
-          url: repo.homepage || `https://gdr-scilog.github.io/${repo.name}`,
+          url: repo.homepage || `https://jn-gdr-scilog.github.io/${repo.name}`,
         };
       })
       .sort((a: Edition, b: Edition) => parseInt(b.year) - parseInt(a.year));
